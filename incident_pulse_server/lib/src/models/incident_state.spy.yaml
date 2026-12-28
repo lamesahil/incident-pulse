@@ -1,0 +1,7 @@
+enum: IncidentState
+serialized: byName
+values:
+  - investigating
+  - identified
+  - monitoring
+  - resolved

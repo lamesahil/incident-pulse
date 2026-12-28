@@ -1,0 +1,24 @@
+# Core Model 2: Incident
+# Belongs to a Service (N:1, cascade delete) and owns many StatusUpdates (1:N).
+class: Incident
+table: incident
+fields:
+  serviceId: int
+  service: Service?, relation(name=service_incidents, field=serviceId, onDelete=Cascade)
+  title: String
+  summary: String
+  severity: IncidentSeverity, default=sev3
+  state: IncidentState, default=investigating
+  affectedRegion: String?
+  assignee: String?
+  startedAt: DateTime, default=now
+  resolvedAt: DateTime?
+  updatedAt: DateTime, default=now
+  updates: List<StatusUpdate>?, relation(name=incident_updates)
+indexes:
+  incident_service_idx:
+    fields: serviceId
+  incident_state_severity_idx:
+    fields: state, severity
+  incident_started_at_idx:
+    fields: startedAt

@@ -1,0 +1,16 @@
+# Serverpod Cloud upload ignore rules.
+# Also respects .gitignore, so generated files and web/app are opted back in.
+config/passwords.yaml
+config/google_client_secret.json
+config/firebase_service_account_key.json
+
+# Managed by Serverpod Cloud automatically.
+config/production.yaml
+config/staging.yaml
+config/development.yaml
+config/test.yaml
+
+# Opt back in to generated code and compiled Flutter Web assets.
+!lib/src/generated/**
+!web/**
+!.scloud/**

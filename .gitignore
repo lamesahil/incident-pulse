@@ -1,0 +1,28 @@
+# Dart & Flutter artifacts
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+pubspec.lock
+*.iml
+
+# Serverpod secrets, cloud state & local runtime data
+.scloud/
+incident_pulse_server/config/passwords.yaml
+incident_pulse_server/config/google_client_secret.json
+incident_pulse_server/config/firebase_service_account_key.json
+incident_pulse_server/web/app/*
+!incident_pulse_server/web/app/.gitkeep
+
+# Environment variables & credentials
+.env
+.env.*
+*.pem
+*.key
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

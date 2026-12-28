@@ -1,0 +1,26 @@
+name: incident_pulse_flutter
+description: Incident Pulse — Dark-mode Flutter Web dashboard connected to Serverpod.
+version: 1.0.0+1
+publish_to: none
+
+environment:
+  sdk: '>=3.12.0 <4.0.0'
+  flutter: '>=3.32.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^8.0.0
+  http: ^1.7.0
+  incident_pulse_client:
+    path: ../incident_pulse_client
+  serverpod_flutter: ^4.2.0
+  web: ^1.1.2
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

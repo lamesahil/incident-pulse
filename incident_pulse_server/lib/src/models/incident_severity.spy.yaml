@@ -1,0 +1,7 @@
+enum: IncidentSeverity
+serialized: byName
+values:
+  - sev1
+  - sev2
+  - sev3
+  - sev4

@@ -1,0 +1,20 @@
+# Core Model 1: Service
+# Represents a monitored system/API/worker. Owns many Incidents (1:N).
+class: Service
+table: service
+fields:
+  name: String
+  slug: String
+  category: String
+  endpointUrl: String?
+  status: ServiceStatus, default=operational
+  uptimePercent: double, default=99.95
+  createdAt: DateTime, default=now
+  updatedAt: DateTime, default=now
+  incidents: List<Incident>?, relation(name=service_incidents)
+indexes:
+  service_slug_unique_idx:
+    fields: slug
+    unique: true
+  service_status_idx:
+    fields: status

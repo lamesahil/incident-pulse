@@ -1,0 +1,36 @@
+# Production configuration (Serverpod Cloud overrides host/port/DB settings via env vars).
+apiServer:
+  port: 8080
+  publicHost: api.example.com
+  publicPort: 443
+  publicScheme: https
+
+insightsServer:
+  port: 8081
+  publicHost: insights.example.com
+  publicPort: 443
+  publicScheme: https
+
+webServer:
+  port: 8082
+  publicHost: app.example.com
+  publicPort: 443
+  publicScheme: https
+
+database:
+  host: database.private.example.com
+  port: 5432
+  name: incident_pulse
+  user: postgres
+  requireSsl: true
+
+redis:
+  enabled: false
+  host: redis.private.example.com
+  port: 6379
+
+maxRequestSize: 524288 # 512 KB
+
+sessionLogs:
+  persistentEnabled: true
+  consoleEnabled: true

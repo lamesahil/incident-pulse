@@ -1,0 +1,24 @@
+incident:
+  - list:
+  - getById:
+  - create:
+  - update:
+  - delete:
+  - simulateOutage:
+  - quickResolve:
+  - generatePostMortem:
+pulseStream:
+  - subscribe:
+service:
+  - list:
+  - getById:
+  - create:
+  - update:
+  - delete:
+  - seedDemoData:
+statusUpdate:
+  - listByIncident:
+  - getById:
+  - create:
+  - update:
+  - delete:

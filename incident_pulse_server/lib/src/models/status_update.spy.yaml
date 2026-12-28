@@ -1,0 +1,14 @@
+# Core Model 3: StatusUpdate
+# Append-only timeline entry belonging to an Incident (N:1, cascade delete).
+class: StatusUpdate
+table: status_update
+fields:
+  incidentId: int
+  incident: Incident?, relation(name=incident_updates, field=incidentId, onDelete=Cascade)
+  message: String
+  author: String
+  stateAfter: IncidentState
+  createdAt: DateTime, default=now
+indexes:
+  status_update_incident_idx:
+    fields: incidentId, createdAt

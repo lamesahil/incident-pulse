@@ -1,0 +1,13 @@
+# Non-table DTO streamed over WebSockets by PulseStreamEndpoint.
+class: PulseEvent
+fields:
+  eventType: String
+  entityType: String
+  entityId: int
+  serviceId: int?
+  incidentId: int?
+  summary: String
+  service: Service?
+  incident: Incident?
+  statusUpdate: StatusUpdate?
+  timestamp: DateTime, default=now

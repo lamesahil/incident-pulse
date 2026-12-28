@@ -1,0 +1,5 @@
+# Serverpod code generator configuration.
+# Run `serverpod generate` from inside incident_pulse_server/ after editing models or endpoints.
+type: server
+client_package_path: ../incident_pulse_client
+server_test_tools_path: test/integration/test_tools

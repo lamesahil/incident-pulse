@@ -1,0 +1,39 @@
+# Local development configuration for Incident Pulse.
+apiServer:
+  port: 8080
+  publicHost: localhost
+  publicPort: 8080
+  publicScheme: http
+
+insightsServer:
+  port: 8081
+  publicHost: localhost
+  publicPort: 8081
+  publicScheme: http
+
+webServer:
+  port: 8082
+  publicHost: localhost
+  publicPort: 8082
+  publicScheme: http
+
+database:
+  host: localhost
+  port: 8090
+  name: incident_pulse
+  user: postgres
+  # Set to true when connecting to managed TLS databases.
+  requireSsl: false
+
+redis:
+  # Keep false for simple single-instance local dev, or set true after starting Redis.
+  # PulseBroadcaster uses MessageScope.auto so real-time streams work either way.
+  enabled: false
+  host: localhost
+  port: 8091
+
+maxRequestSize: 524288 # 512 KB
+
+sessionLogs:
+  persistentEnabled: true
+  consoleEnabled: true

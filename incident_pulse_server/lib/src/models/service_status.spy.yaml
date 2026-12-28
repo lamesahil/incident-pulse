@@ -1,0 +1,7 @@
+enum: ServiceStatus
+serialized: byName
+values:
+  - operational
+  - degraded
+  - outage
+  - maintenance
